@@ -14,7 +14,7 @@ function NotFound() {
         Back to Home
       </a>
     </main>
-  )
+  );
 }
 
 export default NotFound;
